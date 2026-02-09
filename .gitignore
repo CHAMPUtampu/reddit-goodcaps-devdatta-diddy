@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+config.toml
+results/
+logs/
+assets/temp/
+.cache/
+
+# Large model files (download separately)
+vosk-model-en-us-0.22/
+kokoro-v0_19.onnx
+voices.bin
+*.onnx
+*.bin
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Generated content
+*.mp4
+*.mp3
+*.wav
+!assets/backgrounds/**/*.mp4
+!assets/backgrounds/**/*.mp3

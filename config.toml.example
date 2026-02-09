@@ -1,0 +1,59 @@
+[ai]
+ai_similarity_enabled = false
+ai_similarity_keywords = ""
+
+[settings]
+allow_nsfw = true
+theme = "dark"
+times_to_run = 1
+opacity = 0.9
+storymode = false
+storymodemethod = 1
+storymode_max_length = 1500
+resolution_w = 1080
+resolution_h = 1920
+zoom = 2.0
+channel_name = "Your Channel Name"
+show_Reddit_Title = true
+
+[settings.background]
+background_video = "minecraft"
+background_audio = "lofi"
+background_audio_volume = 0.1
+enable_extra_audio = false
+background_thumbnail = false
+background_thumbnail_font_family = "arial"
+background_thumbnail_font_size = 96
+background_thumbnail_font_color = "255,255,255"
+
+[settings.tts]
+voice_choice = "Kokoro"
+random_voice = false
+elevenlabs_voice_name = "Bella"
+elevenlabs_api_key = ""
+aws_polly_voice = "Matthew"
+streamlabs_polly_voice = "Matthew"
+tiktok_voice = "en_us_001"
+tiktok_sessionid = ""
+python_voice = "1"
+py_voice_num = "2"
+silence_duration = 0.3
+no_emojis = false
+kokoro_voice = "am_michael"
+kokoro_speed = 1.0
+
+[reddit.creds]
+client_id = "YOUR_REDDIT_CLIENT_ID"
+client_secret = "YOUR_REDDIT_CLIENT_SECRET"
+username = "YOUR_REDDIT_USERNAME"
+password = "YOUR_REDDIT_PASSWORD"
+2fa = false
+
+[reddit.thread]
+random = false
+subreddit = "AskReddit"
+post_id = ""
+max_comment_length = 500
+min_comment_length = 10
+post_lang = ""
+min_comments = 20
