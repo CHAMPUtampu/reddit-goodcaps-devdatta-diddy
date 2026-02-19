@@ -219,6 +219,13 @@ def main(POST_ID=None) -> None:
                     if result.stdout:
                         print(result.stdout)
                     print_substep("Captions added successfully!", style="bold green")
+                    # Delete the uncaptioned video, keep only the captioned version
+                    try:
+                        if os.path.exists(output_path):
+                            os.remove(output_path)
+                            print_substep(f"Removed uncaptioned video (keeping captioned version only)", style="bold green")
+                    except Exception as del_err:
+                        print_substep(f"Warning: Could not delete uncaptioned video: {del_err}", style="yellow")
                 except subprocess.CalledProcessError as e:
                     print_substep(f"Error adding captions: {e}", style="bold red")
                     if e.stderr:
